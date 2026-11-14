@@ -1,0 +1,7 @@
+{
+  "parent": "quantalink:block/magnet",
+  "textures": {
+    "side": "minecraft:block/amethyst_block",
+    "topbottom": "quantalink:block/amethyst_core_top"
+  }
+}
