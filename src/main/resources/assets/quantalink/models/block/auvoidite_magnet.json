@@ -1,0 +1,7 @@
+{
+  "parent": "quantalink:block/magnet",
+  "textures": {
+    "side": "quantalink:block/auvoidite_magnet",
+    "topbottom": "quantalink:block/auvoidite_magnet_top"
+  }
+}

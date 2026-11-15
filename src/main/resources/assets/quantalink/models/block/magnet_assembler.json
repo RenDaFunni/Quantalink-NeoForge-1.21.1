@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "quantalink:block/magnet_assembler_front",
+    "south": "quantalink:block/magnet_assembler",
+    "east": "quantalink:block/magnet_assembler",
+    "west": "quantalink:block/magnet_assembler",
+    "top": "quantalink:block/magnet_assembler_top",
+    "bottom": "quantalink:block/magnet_assembler_bottom"
+  }
+}

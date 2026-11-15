@@ -1,0 +1,7 @@
+{
+  "parent": "quantalink:block/magnet",
+  "textures": {
+    "side": "quantalink:block/copper_magnet",
+    "topbottom": "quantalink:block/copper_magnet_top"
+  }
+}
